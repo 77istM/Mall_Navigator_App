@@ -1,6 +1,6 @@
 Demo video: https://youtu.be/UcJW3XodZaU
 
-Documentation: [pdf fyp backup document.pdf](https://github.com/77istM/Mall_Navigator_App/blob/master/pdf%20fyp%20backup%20document.pdf)
+Documentation: [fyp document.pdf](https://github.com/77istM/Mall_Navigator_App/blob/master/pdf%20fyp%20backup%20document.pdf)
 
 Location-Based Mall Navigator App
 
