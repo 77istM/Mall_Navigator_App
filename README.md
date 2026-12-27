@@ -1,5 +1,7 @@
 Demo video: https://youtu.be/UcJW3XodZaU
 
+Documentation: pdf fyp backup document.pdf
+
 Location-Based Mall Navigator App
 
 ## To run the app 
